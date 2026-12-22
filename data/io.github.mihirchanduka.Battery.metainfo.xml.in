@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.mihirchanduka.Battery</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Battery</name>
+  <summary>See how long your battery will really last</summary>
+  <description>
+    <p>
+      Battery tracks your laptop battery and predicts how long it will
+      last using a small model that learns from how you actually use your
+      computer, rather than projecting the power draw of this exact second.
+    </p>
+    <ul>
+      <li>Stable time remaining and time-to-full estimates</li>
+      <li>A likely range based on how accurate past predictions were</li>
+      <li>Battery level and power draw over the last 24 hours</li>
+      <li>Battery used per day over the last 10 days</li>
+      <li>Battery health, cycle count and charge limit</li>
+    </ul>
+  </description>
+  <developer id="io.github.mihirchanduka">
+    <name>Battery Contributors</name>
+  </developer>
+  <launchable type="desktop-id">io.github.mihirchanduka.Battery.desktop</launchable>
+  <url type="homepage">https://github.com/mihirchanduka/Battery</url>
+  <url type="bugtracker">https://github.com/mihirchanduka/Battery/issues</url>
+  <content_rating type="oars-1.1"/>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <branding>
+    <color type="primary" scheme_preference="light">#a2f1c6</color>
+    <color type="primary" scheme_preference="dark">#1b5e3b</color>
+  </branding>
+  <releases>
+    <release version="0.1.0" date="2026-11-25">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

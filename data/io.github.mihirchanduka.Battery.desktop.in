@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Battery
+Comment=Track your battery and see how long it will really last
+Exec=batterylife
+Icon=io.github.mihirchanduka.Battery
+Terminal=false
+Type=Application
+Categories=GTK;GNOME;System;Monitor;
+Keywords=battery;power;energy;health;charge;laptop;
+StartupNotify=true
+DBusActivatable=false

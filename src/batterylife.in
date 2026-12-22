@@ -1,0 +1,11 @@
+#!@PYTHON@
+import os
+import signal
+import sys
+
+sys.path.insert(1, '@pkgdatadir@')
+signal.signal(signal.SIGINT, signal.SIG_DFL)
+
+if __name__ == '__main__':
+    from batterylife import main
+    sys.exit(main.main('@VERSION@'))
